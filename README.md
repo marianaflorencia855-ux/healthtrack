@@ -9,6 +9,10 @@ API REST de seguimiento de salud con dashboard visual interactivo.
 - [Node.js](https://nodejs.org) 22 o superior (incluye npm)
 - [Git](https://git-scm.com)
 
+<img width="1103" height="737" alt="Captura de pantalla 2026-12-14 a las 12 15 38 p  m" src="https://github.com/user-attachments/assets/73e3db5d-9759-485b-91a2-faef7807002e" />
+
+
+
 ### Pasos
 
 1. Clona el repositorio (sustituye `URL-DEL-REPOSITORIO` por la que aparece en el botón **Code** de GitHub) y entra en la carpeta:
