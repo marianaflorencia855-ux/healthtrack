@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.local
+coverage/
+
+# Aider Studio (auto-added)
+REPO_MAP.md
+.aider/
+
+.DS_Store
